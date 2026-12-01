@@ -288,7 +288,7 @@ if "messages" not in st.session_state:
 # 8. Barre latérale
 with st.sidebar:
     st.header("🎛️ Personnalisation")
-    compagnie = st.selectbox("Avec qui sortez-vous ?", ["Seul(e)", "En famille / Enfants", "Entre amis", "En couple"])
+    compagnie = st.selectbox("Avec qui sortez-vous ?", ["Seul(e)", "En famille / Enfants", "Entre amis"])
     budget = st.selectbox("Budget souhaité :", ["Gratuit / Économique", "Moyen", "Peu importe"])
 
     st.divider()
